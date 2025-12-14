@@ -1,0 +1,229 @@
+﻿@model SkykBooking_FW.Models.RegisterViewModel
+
+@{
+    ViewBag.Title = "Đăng ký";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - SKYK</title>
+
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+body {
+    background-color: #0b2b38 !important;
+    color: white;
+    padding-top: 0 !important;
+    min-height: 100vh;
+}
+a { color: white; text-decoration: none; }
+a:hover { color: #ccc; }
+
+.custom-login-header, .login-menu {
+    display: none !important;
+}
+
+.skyk-navbar {
+    background-color: #0b2b38 !important;
+}
+.body-content {
+    padding-top: 0 !important;
+}
+
+/* HERO */
+.login-top-section-layout {
+    position: relative;
+    margin-top: -70px;
+    height: 700px;
+    width: 100%;
+    z-index: 1;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: cover;
+    background-image: url('@Url.Content("~/Content/Images/hero2.jpg")') !important;
+}
+
+.image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(11, 43, 56, 0.5) 0%, #0b2b38 100%);
+}
+
+.hero-text-area-layout {
+    position: absolute;
+    bottom: 140px;
+    left: 80px;
+    transform: none;
+    text-align: left;
+    width: 100%;
+    max-width: 600px;
+    z-index: 10;
+    padding: 0 15px;
+}
+
+.login-title {
+    font-size: 3.2rem;
+    font-weight: 600;
+}
+
+.login-subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* FORM */
+.login-bottom-section-layout {
+    background-color: #0b2b38;
+    padding-bottom: 50px;
+    width: 100%;
+    margin-top: -100px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    position: relative;
+    z-index: 50;
+    display: flex;
+    justify-content: center;
+}
+
+.login-form-container {
+    max-width: 450px;
+    padding-top: 50px;
+    position: relative;
+}
+
+.form-wrapper {
+    position: relative;
+}
+
+.login-label {
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.8) !important;
+    font-size: 0.95rem;
+}
+
+.custom-input-dark {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+    padding: 12px 15px;
+    color: white;
+}
+
+.btn-login-submit-single {
+    background-color: black !important;
+    border-color: black !important;
+    color: white !important;
+    font-size: 1.2rem !important;
+    font-weight: 700;
+    border-radius: 8px !important;
+}
+
+.divider-text-social-single {
+    text-align: center; color: rgba(255, 255, 255, 0.7); margin: 30px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+.divider-text-social-single:before {
+    content: "Hoặc đăng kí với";
+    background: #0b2b38;
+    padding: 0 10px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.social-login-group-single { display: flex; justify-content: space-between; gap: 15px; }
+.btn-social-google-single, .btn-social-facebook-single {
+    flex: 1; padding: 10px; border-radius: 5px; font-weight: 600; font-size: 0.95rem; border: none;
+}
+.btn-social-google-single { background-color: white; color: #333; }
+.btn-social-facebook-single { background-color: #1877F2; color: white; }
+
+@@media (max-width: 768px) {
+    .login-top-section-layout { height: 40vh; margin-top: -50px; }
+    .login-bottom-section-layout { margin-top: -50px; }
+    .login-title { font-size: 2rem; }
+    .login-subtitle { font-size: 1rem; }
+}
+    </style>
+</head>
+
+<body>
+
+    <div class="login-page-container-with-layout">
+
+        <!-- HERO -->
+        <div class="login-top-section-layout">
+            <div class="image-overlay"></div>
+            <div class="container hero-text-area-layout">
+                <h2 class="login-title">Đăng ký</h2>
+                <p class="login-subtitle">Tạo tài khoản mới với S K Y K</p>
+            </div>
+        </div>
+
+        <!-- FORM -->
+        <div class="login-bottom-section-layout">
+            <div class="container login-form-container">
+                <div class="form-wrapper">
+
+                    @using (Html.BeginForm("Register", "Account", FormMethod.Post, new { @class = "form-login-single-column" }))
+                    {
+                        @Html.AntiForgeryToken()
+
+                        @Html.ValidationSummary(true, "", new { @class = "text-danger mb-3" })
+
+                        <div class="mb-4">
+                            <label class="form-label login-label">Email</label>
+                            @Html.TextBoxFor(m => m.Email, new { @class = "form-control custom-input-dark" })
+                            @Html.ValidationMessageFor(m => m.Email, "", new { @class = "text-danger" })
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label login-label">Mật khẩu</label>
+                            @Html.PasswordFor(m => m.Password, new { @class = "form-control custom-input-dark" })
+                            @Html.ValidationMessageFor(m => m.Password, "", new { @class = "text-danger" })
+                        </div>
+
+                        <div class="mb-5">
+                            <label class="form-label login-label">Nhập lại mật khẩu</label>
+                            @Html.PasswordFor(m => m.ConfirmPassword, new { @class = "form-control custom-input-dark" })
+                            @Html.ValidationMessageFor(m => m.ConfirmPassword, "", new { @class = "text-danger" })
+                        </div>
+
+                        <button type="submit" class="btn-login-submit-single w-100 py-3 mb-4">
+                            Đăng ký
+                        </button>
+                    }
+                    <div class="divider-text-social-single">Hoặc đăng kí với</div>
+
+                    <div class="social-login-group-single mb-4">
+                        <button type="button" class="btn-social-google-single">
+                            <img src="@Url.Content("~/Content/Images/google.png")" alt="G" width="20" height="20">
+                            <span>Google</span>
+                        </button>
+                        <button type="button" class="btn-social-facebook-single">
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <span>Facebook</span>
+                        </button>
+                    </div>
+
+                    <div class="register-link-bottom-single text-center">
+                        Đã có tài khoản?
+                        <a href="@Url.Action("Login", "Account")"><b>Đăng nhập</b></a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @Scripts.Render("~/bundles/jqueryval")
+</body>
+</html>

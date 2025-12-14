@@ -1,0 +1,634 @@
+﻿@model IEnumerable<SkykBooking_FW.Models.ChuyenBay>
+@using SkykBooking_FW.Models
+
+@{
+    ViewBag.Title = "Kết quả tìm kiếm";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    string dateDisplay = "";
+    if (ViewBag.DepartDate != null)
+    {
+        DateTime d;
+        if (DateTime.TryParse(ViewBag.DepartDate.ToString(), out d))
+        {
+            dateDisplay = "T" + ((int)d.DayOfWeek + 1) + ", " + d.Day + " Thg " + d.Month + " | 4 Người | Thương gia";
+        }
+    }
+    if (string.IsNullOrEmpty(dateDisplay)) { dateDisplay = "T2, 1 Thg 10 | 4 Người | Thương gia"; }
+
+    decimal maxPrice = Model != null && Model.Any() ? Model.Max(m => m.GiaVe) : 5000000;
+}
+
+<div class="booking-page-body">
+
+    <div class="search-hero-section">
+        <div class="container">
+
+            <div class="search-summary-card" id="summaryCard">
+                <div class="d-flex align-items-center">
+                    <div class="summary-icon">
+                        <i class="fa-solid fa-plane"></i>
+                    </div>
+                    <div class="summary-info">
+                        <h3>
+                            @(ViewBag.FromCity ?? "Điểm đi")
+                            <i class="fa-solid fa-arrow-right mx-2" style="font-size: 0.8em;"></i>
+                            @(ViewBag.ToCity ?? "Điểm đến")
+                        </h3>
+                        <p>@dateDisplay</p>
+                    </div>
+                </div>
+                <div>
+                    <button type="button" class="btn-change-search-v2 border-0" onclick="toggleSearchBox(true)">Đổi</button>
+                </div>
+            </div>
+
+            <div class="search-edit-box" id="editForm">
+                <button type="button" class="btn-close-search" onclick="toggleSearchBox(false)">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+                <form action="@Url.Action("Search", "Booking")" method="get">
+                    <div class="search-options-nav">
+                        <select class="search-pill-select"><option>Khứ hồi</option><option>Một chiều</option></select>
+                        <select class="search-pill-select"><option>1 Hành khách</option><option>2 Hành khách</option></select>
+                        <select class="search-pill-select"><option>Phổ thông</option><option>Thương gia</option></select>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="mb-1 fw-bold text-dark small ps-1">Từ / Đến</label>
+                            <div class="input-group-merged">
+                                <div style="position:relative; flex:1;">
+                                    <i class="fa-solid fa-building input-icon"></i>
+                                    <input type="text" class="input-half" name="fromCity" value="@ViewBag.FromCity" placeholder="Điểm khởi hành">
+                                </div>
+
+                                <div class="input-separator-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+                                <div style="position:relative; flex:1;">
+                                    <i class="fa-solid fa-location-dot input-icon"></i>
+                                    <input type="text" class="input-half" name="toCity" value="@ViewBag.ToCity" placeholder="Điểm đến">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="mb-1 fw-bold text-dark small ps-1">Ngày đi / Ngày về</label>
+                            <div class="input-group-merged">
+                                <div style="position:relative; flex:1;">
+                                    <i class="fa-solid fa-calendar-days input-icon"></i>
+                                    <input type="text" class="input-half" name="departDate" value="@ViewBag.DepartDate"
+                                           placeholder="dd/mm/yyyy" onfocus="(this.type='date')" onblur="(this.type='text')">
+                                </div>
+
+                                <div class="input-separator-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+                                <div style="position:relative; flex:1;">
+                                    <i class="fa-solid fa-calendar-check input-icon"></i>
+                                    <input type="text" class="input-half" name="returnDate" placeholder="dd/mm/yyyy"
+                                           onfocus="(this.type='date')" onblur="(this.type='text')">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="clearfix">
+                        <button type="submit" class="btn-search-submit">Tìm kiếm</button>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container pb-5">
+
+        <div class="mb-4">
+            <span class="filter-tag">Lọc</span>
+            <span class="filter-tag red" onclick="resetFilters()">Xóa lọc</span>
+            <span class="filter-tag active" id="count-result">Các chuyến bay phù hợp</span>
+        </div>
+
+        <div class="row">
+            <div class="col-md-3 filter-sidebar">
+                <div class="filter-group">
+                    <div class="filter-title" onclick="toggleFilter(this)">
+                        Số điểm dừng <i class="fa-solid fa-chevron-up"></i>
+                    </div>
+                    <div class="filter-content">
+                        <div class="mt-3">
+                            <label class="custom-check-item">
+                                <input type="checkbox" class="filter-stop" value="0" onchange="filterFlights()"> Bay thẳng
+                            </label>
+                            <label class="custom-check-item">
+                                <input type="checkbox" class="filter-stop" value="1" onchange="filterFlights()"> 1 Điểm dừng
+                            </label>
+                            <label class="custom-check-item">
+                                <input type="checkbox" class="filter-stop" value="many" onchange="filterFlights()"> Nhiều điểm dừng
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <div class="filter-title" onclick="toggleFilter(this)">
+                        Giá <i class="fa-solid fa-chevron-up"></i>
+                    </div>
+                    <div class="filter-content">
+                        <div class="mt-3">
+                            <input type="range" id="priceRange" min="0" max="@(maxPrice + 1000000)" value="@(maxPrice + 1000000)" oninput="updatePriceLabel(this.value)" onchange="filterFlights()">
+                            <div class="d-flex justify-content-between text-white-50 mt-2" style="font-size: 0.8rem;">
+                                <span>0 đ</span>
+                                <span id="priceLabel">@String.Format("{0:0,0}", maxPrice + 1000000) đ</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <div class="filter-title" onclick="toggleFilter(this)">
+                        Hãng hàng không <i class="fa-solid fa-chevron-up"></i>
+                    </div>
+                    <div class="filter-content">
+                        <div class="mt-3">
+                            <label class="custom-check-item">
+                                <input type="checkbox" class="filter-airline" value="Vietnam Airlines" onchange="filterFlights()"> Hãng hàng không Việt Nam
+                            </label>
+                            <label class="custom-check-item">
+                                <input type="checkbox" class="filter-airline" value="VietJet Air" onchange="filterFlights()"> Hãng hàng không Quốc tế
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="filter-group" style="border-bottom: none;">
+                    <div class="filter-title" onclick="toggleFilter(this)">
+                        Giá khởi hành <i class="fa-solid fa-chevron-up"></i>
+                    </div>
+                    <div class="filter-content">
+                        <div class="mt-3">
+                            <label class="custom-check-item">
+                                <input type="checkbox" class="filter-time" value="sangsom" onchange="filterFlights()"> Bay sớm <span class="text-white-50 small">(00:00 - 06:00)</span>
+                            </label>
+                            <label class="custom-check-item">
+                                <input type="checkbox" class="filter-time" value="sang" onchange="filterFlights()"> Bay buổi sáng <span class="text-white-50 small">(06:00 - 12:00)</span>
+                            </label>
+                            <label class="custom-check-item">
+                                <input type="checkbox" class="filter-time" value="chieu" onchange="filterFlights()"> Bay buổi chiều <span class="text-white-50 small">(12:00 - 18:00)</span>
+                            </label>
+                            <label class="custom-check-item">
+                                <input type="checkbox" class="filter-time" value="toi" onchange="filterFlights()"> Bay đêm <span class="text-white-50 small">(18:00 - 02:00)</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-9">
+
+                @using System.Web.Mvc
+                @using System.Web
+                @using SkykBooking_FW.Models
+
+                @helper RenderFareCards(ChuyenBay flight)
+                {
+                    decimal basePrice = flight.GiaVe;
+
+                    var fares = new List<FareViewModel>
+                    {
+                    new FareViewModel {
+                        FareName = "Eco", Price = basePrice, LuggageCarry = "7kg xách tay", LuggageCheckin = "Không ký gửi",
+                        Flexibility = "Đổi lịch (có phí)", IsRefundable = false, HasMeal = false, HasLounge = false, StyleClass = "fare-eco"
+                    },
+                    new FareViewModel {
+                        FareName = "Deluxe", Price = basePrice * 1.4M, LuggageCarry = "7kg xách tay", LuggageCheckin = "20kg ký gửi",
+                        Flexibility = "Đổi lịch (có phí)", IsRefundable = false, HasMeal = false, HasLounge = false, StyleClass = "fare-deluxe"
+                    },
+                    new FareViewModel {
+                        FareName = "SkyBoss", Price = basePrice * 2.9M, LuggageCarry = "10kg xách tay", LuggageCheckin = "10kg ký gửi",
+                        Flexibility = "Đổi lịch (miễn phí)", IsRefundable = false, HasMeal = true, HasLounge = true, StyleClass = "fare-skyboss"
+                    }
+                };
+
+                <div class="row g-3 fare-card-row">
+                @foreach (var fare in fares)
+                {
+                    <div class="col-md-4">
+                        <div class="fare-card @fare.StyleClass">
+                            <div class="fare-header">
+                                <h4 class="fare-name">@fare.FareName</h4>
+                                <div class="fare-price">@String.Format("{0:0,0}", fare.Price) VND</div>
+                            </div>
+                            <div class="fare-body">
+                                <h5 class="feature-title">Hành lý</h5>
+                                <ul>
+                                    <li><i class="fa-solid fa-suitcase"></i> @fare.LuggageCarry</li>
+                                    <li><i class="fa-solid @(fare.LuggageCheckin.Contains("Không") ? "fa-circle-xmark" : "fa-suitcase-rolling")"></i> @fare.LuggageCheckin</li>
+                                </ul>
+                                <h5 class="feature-title small">Tính linh hoạt</h5>
+                                <ul>
+                                    <li><i class="fa-solid @(fare.Flexibility.Contains("miễn phí") ? "fa-circle-check text-success" : "fa-rotate-left")"></i> @fare.Flexibility</li>
+                                    <li><i class="fa-solid @(fare.HasMeal ? "fa-utensils" : "fa-circle-xmark")"></i> @(fare.HasMeal ? "Suất ăn" : "Không suất ăn")</li>
+                                    <li><i class="fa-solid @(fare.HasLounge ? "fa-chair" : "fa-circle-xmark")"></i> @(fare.HasLounge ? "Phòng chờ" : "Không phòng chờ")</li>
+                                </ul>
+                            </div>
+                            <div class="fare-footer">
+                                <a href="@Url.Action("Checkout", "Booking", new { flightId = flight.MaChuyenBay, fareName = fare.FareName })" class="btn-select-fare-inline">ĐẶT</a>
+                            </div>
+                        </div>
+                    </div>
+                }
+                </div>
+                }
+
+                @if (Model == null || !Model.Any())
+                {
+                    <div class="text-center text-white py-5"><h3>Không tìm thấy chuyến bay nào.</h3></div>
+                }
+                else
+                {
+                    foreach (var item in Model)
+                    {
+                        var hour = item.ThoiGianDi.Hour;
+
+                        var timeCode = "";
+                        if (hour < 6) { timeCode = "sangsom"; }
+                        else if (hour < 12) { timeCode = "sang"; }
+                        else if (hour < 18) { timeCode = "chieu"; }
+                        else { timeCode = "toi"; }
+
+                        var stops = 0; 
+
+                        <div class="flight-card-group"
+                             data-price="@item.GiaVe"
+                             data-airline="@item.DoiTac.TenDoiTac"
+                             data-time="@timeCode"
+                             data-stops="@stops">
+
+                            <div class="flight-card-v2 item-flight" onclick="toggleFareDetails(this)">
+
+                                <div class="airline-logo-area">
+                                    @if (item.DoiTac != null && !string.IsNullOrEmpty(item.DoiTac.Logo))
+                                    {
+                                        <img src="@item.DoiTac.Logo"
+                                             alt="@item.DoiTac.TenDoiTac"
+                                             class="airline-logo-thumb" />
+                                    }
+                                    else
+                                    {
+                                        <div class="logo-placeholder">@item.DoiTac.TenDoiTac.Substring(0, 1)</div>
+                                    }
+                                    <span class="airline-name">@item.DoiTac.TenDoiTac</span>
+                                </div>
+
+                                <div class="flight-time-area">
+                                    <div class="time-point">
+                                        <h4>@item.ThoiGianDi.ToString("HH:mm")</h4>
+                                        <span>@item.SanBayDi.MaSanBay</span>
+                                    </div>
+                                    <div class="duration-line">
+                                        @{ var duration = item.ThoiGianDen - item.ThoiGianDi; string durationText = string.Format("{0}h {1}p", duration.Hours, duration.Minutes); }
+                                        <div class="duration-text">@durationText</div>
+                                        <div class="duration-text small text-muted">Bay thẳng</div>
+                                        <div class="line-arrow"></div>
+                                    </div>
+                                    <div class="time-point">
+                                        <h4>@item.ThoiGianDen.ToString("HH:mm")</h4>
+                                        <span>@item.SanBayDen.MaSanBay</span>
+                                    </div>
+                                </div>
+
+                                <div class="price-action-area">
+                                    <span class="price-label">Giá từ</span>
+                                    <span class="price-v2">@String.Format("{0:0,0}", item.GiaVe) VND</span>
+                                    <button type="button" class="btn-select-flight-toggle">
+                                        Chọn <i class="fa-solid fa-chevron-down ms-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="fare-details-container">
+                                <div class="fare-details-content">
+                                    @RenderFareCards(item) 
+                                </div>
+                            </div>
+                        </div>
+                    }
+
+                    <div id="no-result-msg" class="text-center text-white py-5" style="display:none;">
+                        <h4>Không có chuyến bay nào khớp với bộ lọc.</h4>
+                        <button class="btn btn-outline-light btn-sm mt-3" onclick="resetFilters()">Xóa bộ lọc</button>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.flight-card-group {
+    background-color: transparent; 
+    border-radius: 12px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.flight-card-group .flight-card-v2 {
+]    background-color: white !important; 
+    color: #333 !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    
+    padding: 20px !important;
+    margin-bottom: 0 !important;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.flight-card-group .airline-name, 
+.flight-card-group .time-point h4 {
+    color: #333 !important;
+}
+.flight-card-group .price-v2 {
+    color: #E74C3C !important; 
+    font-weight: 700;
+}
+.flight-card-group .price-label, 
+.flight-card-group .time-point span, 
+.flight-card-group .duration-text {
+    color: #777 !important;
+}
+
+.flight-card-group .btn-select-flight-toggle {
+    background-color: #0B2B38; 
+    color: white;
+    padding: 5px 25px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.fare-details-container {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out;
+    padding: 0 15px 0 15px;
+    background-color: white; 
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+.fare-details-content {
+    border-top: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.flight-card-group .flight-card-v2.active {
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    background-color: #f5f5f5 !important; 
+}
+
+.fare-card {
+    background: white !important;
+    color: #333 !important;
+    border-radius: 8px;
+    padding: 15px;
+    height: 100%;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.fare-card .fare-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #082837 !important; 
+    margin-bottom: 5px;
+}
+.fare-card .fare-price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #E74C3C !important; 
+    margin-bottom: 10px;
+}
+
+.fare-card .feature-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #082837 !important;
+    margin-top: 15px;
+    border-bottom: 1px dashed #eee;
+    padding-bottom: 5px;
+}
+
+.fare-card li {
+    color: #555 !important;
+}
+.fare-card li i {
+    color: #456977 !important;
+}
+.fare-card li i.fa-circle-xmark {
+    color: #E74C3C !important;
+}
+.fare-card li i.text-success {
+    color: #28a745 !important; 
+}
+
+
+.btn-select-fare-inline {
+    background-color: #082837 !important; 
+    color: white !important;
+    padding: 8px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-top: auto; 
+    transition: 0.3s;
+}
+
+.fare-skyboss {
+    border: 2px solid #4CB4E7 !important;
+}
+.fare-skyboss .fare-header {
+    background-color: #f7fcff !important;
+}
+
+
+.airline-logo-thumb {
+    width: 120px !important;
+    height: 70px !important; 
+    object-fit: contain;
+    background-color: white; 
+    padding: 2px;
+    border-radius: 4px;
+    object-fit: contain !important; 
+    margin-bottom: 8px;
+}
+
+.logo-placeholder {
+    width: 70px; 
+    height: 70px; 
+    line-height: 70px; 
+    
+    font-size: 2rem;
+    
+    text-align: center;
+    background-color: #eee;
+    color: #0B2B38;
+    font-weight: 700;
+    border-radius: 8px; 
+    margin-bottom: 8px;
+}
+
+.airline-logo-area {
+    width: 140px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.airline-name {
+   font-size: 1rem !important; 
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+}
+
+</style>
+
+<script>
+    function toggleFilter(element) {
+        var parentGroup = element.parentElement;
+        var content = element.nextElementSibling;
+
+        if (content) {
+            if (content.style.display === "none") {
+                content.style.display = "block";
+                parentGroup.classList.remove("collapsed");
+            } else {
+                content.style.display = "none";
+                parentGroup.classList.add("collapsed");
+            }
+        }
+    }
+
+    function updatePriceLabel(val) {
+        var label = document.getElementById('priceLabel');
+        if (label) {
+            label.innerText = new Intl.NumberFormat('vi-VN').format(val) + " đ";
+        }
+    }
+
+    function filterFlights() {
+        var slider = document.getElementById('priceRange');
+        var maxPrice = slider ? parseFloat(slider.value) : 9999999999;
+
+        function getCheckedValues(selector) {
+            var values = [];
+            document.querySelectorAll(selector + ':checked').forEach(function (el) {
+                values.push(el.value);
+            });
+            return values;
+        }
+
+        var checkedAirlines = getCheckedValues('.filter-airline');
+        var checkedTimes = getCheckedValues('.filter-time');
+        var checkedStops = getCheckedValues('.filter-stop');
+
+        var flights = document.getElementsByClassName('item-flight');
+        var visibleCount = 0;
+
+        for (var i = 0; i < flights.length; i++) {
+            var card = flights[i];
+
+            var price = parseFloat(card.getAttribute('data-price')) || 0;
+            var airline = card.getAttribute('data-airline') || "";
+            var time = card.getAttribute('data-time') || "";
+            var stops = card.getAttribute('data-stops') || "0";
+
+
+            var isPriceOk = price <= maxPrice;
+
+            var isAirlineOk = (checkedAirlines.length === 0) || checkedAirlines.includes(airline);
+
+            var isTimeOk = (checkedTimes.length === 0) || checkedTimes.includes(time);
+
+            var isStopOk = (checkedStops.length === 0) || checkedStops.includes(stops);
+
+            if (isPriceOk && isAirlineOk && isTimeOk && isStopOk) {
+                card.style.display = "flex";
+                visibleCount++;
+            } else {
+                card.style.display = "none";
+            }
+        }
+
+        var countLabel = document.getElementById('count-result');
+        if (countLabel) countLabel.innerText = "Hiển thị " + visibleCount + " chuyến bay";
+
+        var msgDiv = document.getElementById('no-result-msg');
+        if (msgDiv) {
+            if (visibleCount === 0 && flights.length > 0) msgDiv.style.display = 'block';
+            else msgDiv.style.display = 'none';
+        }
+    }
+
+    function resetFilters() {
+        document.querySelectorAll('input[type="checkbox"]').forEach(function (cb) {
+            cb.checked = false;
+        });
+
+        var slider = document.getElementById('priceRange');
+        if (slider) {
+            slider.value = slider.max;
+            updatePriceLabel(slider.max);
+        }
+
+        document.querySelectorAll('.filter-content').forEach(function (ct) {
+            ct.style.display = 'block';
+        });
+        document.querySelectorAll('.filter-group').forEach(function (gr) {
+            gr.classList.remove('collapsed');
+        });
+
+        filterFlights();
+    }
+    function toggleSearchBox(show) {
+        var summary = document.getElementById('summaryCard');
+        var form = document.getElementById('editForm');
+
+        if (show) {
+            summary.style.display = 'none';
+            form.style.display = 'block';
+        } else {
+            summary.style.display = 'flex';
+            form.style.display = 'none';
+        }
+    }
+    function toggleFareDetails(buttonElement) {
+        var group = buttonElement.closest('.flight-card-group');
+        if (!group) return;
+
+        var detailsContainer = group.querySelector('.fare-details-container');
+
+        if (detailsContainer.style.maxHeight && detailsContainer.style.maxHeight !== '0px') {
+            detailsContainer.style.maxHeight = '0px';
+            buttonElement.classList.remove('active');
+        } else {
+            document.querySelectorAll('.fare-details-container').forEach(function (el) {
+                el.style.maxHeight = '0px';
+            });
+            document.querySelectorAll('.flight-card-v2').forEach(function (el) {
+                el.classList.remove('active');
+            });
+
+            detailsContainer.style.maxHeight = detailsContainer.scrollHeight + "px";
+            buttonElement.classList.add('active');
+        }
+    }
+</script>

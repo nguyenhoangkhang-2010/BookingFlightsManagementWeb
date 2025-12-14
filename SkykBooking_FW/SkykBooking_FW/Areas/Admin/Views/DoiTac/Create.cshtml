@@ -1,0 +1,132 @@
+﻿@model SkykBooking_FW.Models.DoiTac
+@{
+    ViewBag.Title = "Thêm Đối Tác Mới";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="admin-form-wrapper">
+
+    <h3 class="admin-title">Thêm Đối Tác Mới</h3>
+
+    @using (Html.BeginForm("Create", "DoiTac", FormMethod.Post))
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="admin-table-card form-content-padding">
+            @Html.ValidationSummary(true, "", new { @class = "text-danger mb-3" })
+
+            <div class="mb-4">
+                @Html.LabelFor(model => model.TenDoiTac, "Tên Đối Tác", new { @class = "form-label form-label-custom" })
+                @Html.EditorFor(model => model.TenDoiTac, new { htmlAttributes = new { @class = "form-control form-control-custom" } })
+                @Html.ValidationMessageFor(model => model.TenDoiTac, "", new { @class = "text-danger mt-1" })
+            </div>
+
+            <div class="mb-4">
+                @Html.LabelFor(model => model.Logo, "URL Logo", new { @class = "form-label form-label-custom" })
+                @Html.EditorFor(model => model.Logo, new
+                {
+                    htmlAttributes = new
+                    {
+                        @class = "form-control form-control-custom",
+                        placeholder = "Dán đường dẫn ảnh logo online (ví dụ: https://example.com/logo.png)"
+                    }
+                })
+                @Html.ValidationMessageFor(model => model.Logo, "", new { @class = "text-danger mt-1" })
+                <small class="form-text text-muted">Đảm bảo URL logo có thể truy cập công khai.</small>
+            </div>
+
+            <div class="pt-3 border-top-custom">
+                <input type="submit" value="Thêm Mới" class="btn btn-primary-custom me-3" />
+                <a href="@Url.Action("Index")" class="btn btn-secondary-outline-custom">Quay lại danh sách</a>
+            </div>
+        </div>
+    }
+</div>
+
+<style>
+    :root {
+        --skyk-primary-blue: #17a2b8;
+        --skyk-bg-dark: #0b2b38;
+        --skyk-text-dark: #343a40; 
+    }
+
+    .admin-navbar h2 {
+        display: none;
+    }
+
+    .admin-form-wrapper {
+        max-width: 600px; 
+        margin: 0 auto; 
+        padding-top: 20px;
+    }
+    
+    .admin-title {
+        color: var(--skyk-bg-dark); 
+        font-weight: 700;
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+    }
+
+    .admin-table-card.form-content-padding {
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+        padding: 30px !important; 
+    }
+
+    .form-label-custom {
+        font-weight: 600;
+        color: var(--skyk-bg-dark); 
+        margin-bottom: 5px;
+    }
+
+    .form-control-custom {
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 10px 15px;
+        transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-control-custom:focus {
+        border-color: var(--skyk-primary-blue); 
+        box-shadow: 0 0 0 0.25rem rgba(23, 162, 184, 0.25); 
+    }
+
+    .border-top-custom {
+        border-top: 1px solid #eee;
+        margin-top: 15px;
+        padding-top: 15px;
+    }
+
+    .btn-primary-custom {
+        background-color: var(--skyk-primary-blue);
+        border-color: var(--skyk-primary-blue);
+        color: white;
+        font-weight: 600;
+        padding: 8px 15px;
+        border-radius: 4px;
+        transition: all 0.2s;
+    }
+    .btn-primary-custom:hover {
+        background-color: #117a8b;
+        border-color: #10707e;
+    }
+
+    .btn-secondary-outline-custom {
+        background-color: transparent;
+        border: 1px solid #6c757d;
+        color: #6c757d;
+        padding: 8px 15px;
+        border-radius: 4px;
+        text-decoration: none;
+        transition: all 0.2s;
+    }
+    .btn-secondary-outline-custom:hover {
+        background-color: #6c757d;
+        color: white;
+    }
+</style>    
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+}

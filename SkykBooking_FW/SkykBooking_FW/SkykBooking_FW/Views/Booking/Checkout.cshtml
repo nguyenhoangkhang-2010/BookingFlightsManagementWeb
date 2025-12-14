@@ -1,0 +1,285 @@
+﻿@model SkykBooking_FW.Models.ChuyenBay
+
+@{
+    ViewBag.Title = "Thanh toán vé máy bay";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="checkout-page-body py-5" style="margin-top: 70px;">
+    <div class="container">
+        
+        <h2 class="text-white fw-bold mb-5">Xác nhận & Thanh toán</h2>
+
+        <div class="row g-4">
+            
+            <div class="col-lg-8">
+                
+                <div class="flight-detail-card mb-4">
+                    <div class="card-header-checkout">
+                        Chuyến bay khởi hành đã chọn
+                        <span class="fw-bold">@Model.SanBayDi.MaSanBay -> @Model.SanBayDen.MaSanBay | @Model.ThoiGianDi.ToString("dd/MM/yyyy | HH:mm")</span>
+                        <a href="@Url.Action("Search", "Booking")" class="btn-change-flight">Đổi chuyến</a>
+                    </div>
+                    
+                    <div class="card-body-checkout">
+                        <div class="row align-items-center">
+                            
+                            <div class="col-md-3 text-center">
+                                @if (Model.DoiTac != null && !string.IsNullOrEmpty(Model.DoiTac.Logo))
+                                {
+                                    <img src="@Model.DoiTac.Logo" alt="@Model.DoiTac.TenDoiTac" class="airline-logo-large mb-2"/>
+                                }
+                                else
+                                {
+                                    <div class="logo-placeholder-large mb-2">@Model.DoiTac.TenDoiTac.Substring(0, 1)</div>
+                                }
+                                <p class="text-muted small mb-0 fw-bold">@Model.DoiTac.TenDoiTac</p>
+                            </div>
+
+                            <div class="col-md-9">
+                                <div class="flight-time-info">
+                                    <div class="time-point-checkout">
+                                        <p class="mb-0 fw-bold">@Model.ThoiGianDi.ToString("HH:mm")</p>
+                                        <p class="mb-0 small text-muted">@Model.ThoiGianDi.ToString("dd MMMM, yyyy")</p>
+                                    </div>
+
+                                    <div class="duration-line-checkout">
+                                        @{
+                                            var duration = Model.ThoiGianDen - Model.ThoiGianDi;
+                                            string durationText = string.Format("{0} tiếng {1} phút", duration.Hours, duration.Minutes);
+                                        }
+                                        <p class="duration-text-checkout small text-muted">@durationText - Bay thẳng</p>
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-dot end"></div>
+                                    </div>
+
+                                    <div class="time-point-checkout">
+                                        <p class="mb-0 fw-bold">@Model.ThoiGianDen.ToString("HH:mm")</p>
+                                        <p class="mb-0 small text-muted">@Model.ThoiGianDen.ToString("dd MMMM, yyyy")</p>
+                                    </div>
+                                </div>
+
+                                <div class="flight-details-summary mt-3">
+                                    <p>Sân bay: <span class="fw-bold">@Model.SanBayDi.TenSanBay (@Model.SanBayDi.MaSanBay)</span></p>
+                                    <p>Sân bay đến: <span class="fw-bold">@Model.SanBayDen.TenSanBay (@Model.SanBayDen.MaSanBay)</span></p>
+                                    <p><i class="fa-solid fa-suitcase me-2"></i> Hành lý xách tay 7kg</p>
+                                    <p><i class="fa-solid fa-ban me-2"></i> Không hoàn trả</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="text-white-50 small">Nếu là vé khứ hồi, chuyến bay về sẽ được hiển thị ở đây.</p>
+
+                <h4 class="text-white fw-bold mt-5 mb-3">Các phương thức thanh toán</h4>
+                <div class="payment-methods-card">
+                    <div class="row g-2 justify-content-start">
+                        <div class="col-2"><img src="@Url.Content("~/Content/Images/logo_acb.png")" alt="ACB" class="payment-logo" /></div>
+                        <div class="col-2"><img src="@Url.Content("~/Content/Images/logo_visa.png")" alt="VISA" class="payment-logo" /></div>
+                        <div class="col-2"><img src="@Url.Content("~/Content/Images/logo_momo.png")" alt="MoMo" class="payment-logo" /></div>
+                        <div class="col-2"><img src="@Url.Content("~/Content/Images/logo_bidv.png")" alt="BIDV" class="payment-logo" /></div>
+                        <div class="col-2"><img src="@Url.Content("~/Content/Images/logo_mbbank.png")" alt="MB Bank" class="payment-logo" /></div>
+                        <div class="col-2"><img src="@Url.Content("~/Content/Images/logo_agribank.png")" alt="Agribank" class="payment-logo" /></div>
+                        <div class="col-2"><img src="@Url.Content("~/Content/Images/logo_vietcombank.png")" alt="Vietcombank" class="payment-logo" /></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+                <div class="price-summary-card">
+                    <h5 class="fw-bold mb-3">Chi tiết giá</h5>
+                    <div class="price-line">
+                        <span>Giá vé cơ bản</span>
+                        <span class="fw-bold">@String.Format("{0:0,0}", ViewBag.Subtotal) VND</span>
+                    </div>
+                    <div class="price-line discount-line mb-3">
+                        <span>Tổng giảm giá (SKYK10)</span>
+                        <span class="fw-bold text-danger">-@String.Format("{0:0,0}", ViewBag.Discount) VND</span>
+                    </div>
+
+                    <div class="price-line total-line pt-2 mt-3">
+                        <span class="fw-bold fs-5">Tổng cộng</span>
+                        <span class="fw-bold fs-5">@String.Format("{0:0,0}", ViewBag.Total) VND</span>
+                    </div>
+
+                    <button class="btn-checkout mt-4 w-100">Thanh Toán</button>
+                    <p class="text-center small text-muted mt-2">Bao gồm thuế và phí</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .checkout-page-body {
+        background-color: #082837; 
+    }
+
+    .flight-detail-card {
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        color: #333;
+    }
+    
+    .card-header-checkout {
+        background-color: #f8f8f8;
+        padding: 15px 20px;
+        border-bottom: 1px solid #eee;
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+        font-size: 0.9rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .btn-change-flight {
+        background: #082837;
+        color: white;
+        padding: 5px 15px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+
+    .card-body-checkout {
+        padding: 20px;
+    }
+
+    .airline-logo-large {
+        width: 120px;
+        height: auto;
+        object-fit: contain;
+        background-color: white;
+        padding: 5px;
+        border-radius: 6px;
+        border: 1px solid #eee;
+    }
+
+    .logo-placeholder-large {
+        width: 80px;
+        height: 80px;
+        line-height: 80px;
+        background-color: #eee;
+        color: #082837;
+        font-size: 2rem;
+        font-weight: bold;
+        text-align: center;
+        border-radius: 8px;
+        margin: 0 auto;
+    }
+
+    .flight-time-info {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        margin-bottom: 10px;
+    }
+    
+    .time-point-checkout {
+        text-align: center;
+        width: 80px;
+    }
+    
+    .duration-line-checkout {
+        flex-grow: 1;
+        position: relative;
+        padding-top: 5px;
+        margin: 0 10px;
+    }
+    .duration-line-checkout::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 0;
+        right: 0;
+        height: 1px;
+        background: #ccc;
+    }
+    .duration-text-checkout {
+        text-align: center;
+        background: white;
+        position: relative;
+        z-index: 1;
+        padding: 0 5px;
+        margin-top: -5px;
+    }
+    .timeline-dot {
+        position: absolute;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #082837;
+        top: calc(50% - 4px);
+        left: -5px;
+    }
+    .timeline-dot.end {
+        left: auto;
+        right: -5px;
+    }
+
+    .flight-details-summary p {
+        font-size: 0.9rem;
+        line-height: 1.2;
+        margin-bottom: 5px;
+        color: #555;
+    }
+
+
+    .price-summary-card {
+        background-color: white;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        color: #333;
+        position: sticky; 
+        top: 90px;
+    }
+    .price-line {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.95rem;
+        margin-bottom: 5px;
+    }
+    .discount-line {
+        color: #dc3545;
+    }
+    .total-line {
+        border-top: 2px dashed #eee;
+    }
+    .btn-checkout {
+        background-color: #082837;
+        color: white;
+        padding: 12px;
+        border-radius: 8px;
+        border: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+    .btn-checkout:hover {
+        background-color: #0b3d52;
+    }
+
+    .payment-methods-card {
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+    }
+    .payment-logo {
+        width: 100%;
+        height: auto;
+        max-height: 35px;
+        object-fit: contain;
+        margin: 5px 0;
+        filter: grayscale(100%);
+        opacity: 0.8;
+        transition: filter 0.3s, opacity 0.3s;
+    }
+    .payment-logo:hover {
+        filter: grayscale(0%);
+        opacity: 1;
+    }
+</style>

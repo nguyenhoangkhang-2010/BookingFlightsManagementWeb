@@ -1,0 +1,231 @@
+﻿@model IEnumerable<SkykBooking_FW.Models.DoiTac>
+@{
+    ViewBag.Title = "Đối Tác/Hãng Hàng Không";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div>
+
+    <div class="d-flex justify-content-between align-items-center mb-4 pb-3 admin-header-actions">
+        <h3 class="admin-title">Danh sách Đối Tác/Hãng Hàng Không</h3>
+        <a href="@Url.Action("Create", "DoiTac")" class="btn btn-primary-custom">
+            <i class="fa-solid fa-plus me-2"></i> Thêm Đối Tác Mới
+        </a>
+    </div>
+
+    <div class="admin-table-card">
+        <table class="table table-borderless table-light-custom">
+            <thead>
+                <tr>
+                    <th style="width: 10%; text-align: center;">Logo</th>
+                    <th style="width: 35%;">Tên Đối Tác</th>
+                    <th style="width: 15%;">Mã Đối Tác</th>
+                    <th style="width: 40%; text-align: center;">Hành Động</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr class="align-middle">
+                        <td class="text-center">
+                            @if (!string.IsNullOrEmpty(item.Logo))
+                            {
+                                <img src="@item.Logo"
+                                     alt="@item.TenDoiTac"
+                                     class="partner-logo-thumb" />
+                            }
+                        </td>
+                        <td>
+                            <span class="fw-bold">@Html.DisplayFor(modelItem => item.TenDoiTac)</span>
+                        </td>
+                        <td>
+                            <span class="badge bg-secondary-custom">@Html.DisplayFor(modelItem => item.MaDoiTac)</span>
+                        </td>
+                        <td class="text-center actions-column">
+                            <a href="@Url.Action("Edit", new { id = item.MaDoiTac })"
+                               class="btn btn-sm btn-success btn-action btn-edit" title="Sửa thông tin">
+                                <i class="fa-solid fa-pen-to-square"></i> Sửa
+                            </a>
+
+                            <a href="@Url.Action("Details", new { id = item.MaDoiTac })"
+                               class="btn btn-sm btn-info btn-action btn-detail" title="Xem chi tiết">
+                                <i class="fa-solid fa-eye"></i> Chi tiết
+                            </a>
+
+                            <a href="@Url.Action("Delete", new { id = item.MaDoiTac })"
+                               class="btn btn-sm btn-danger btn-action btn-delete" title="Xóa đối tác">
+                                <i class="fa-solid fa-trash-can"></i> Xóa
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<style>
+
+    :root {
+        --skyk-primary-blue: #17a2b8; 
+        --skyk-bg-dark: #0b2b38;
+        --skyk-text-dark: #343a40; 
+        --skyk-border-light: #e9ecef;
+    }
+
+    body {
+        background-color: #f8f9fa !important;
+        color: var(--skyk-text-dark);
+    }
+
+    .admin-navbar h2 {
+         display: none;
+
+    }
+
+
+        .admin-header-actions {
+                border-bottom: 1px solid #dee2e6;
+                margin: 0;
+                padding-bottom: 12px;
+
+    }
+
+        .admin-title {
+                color: var(--skyk-bg-dark);
+                font-weight: 700;
+                font-size: 1.8rem;
+
+    }
+
+
+        .admin-table-card {
+                background-color: white;
+                border-radius: 8px;
+                box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+                overflow: hidden;
+                margin: 0;
+                padding: 20px; 
+
+    }
+
+
+  
+        .table-light-custom th {
+                background-color: var(--skyk-bg-dark);
+                color: white;
+                border-bottom: 2px solid var(--skyk-bg-dark);
+                font-weight: 600;
+                padding: 10px 15px;
+                vertical-align: middle;
+
+    }
+
+
+        .table-light-custom td {
+                border-color: var(--skyk-border-light);
+                vertical-align: middle;
+                padding: 12px 15px;
+
+    }
+
+        .table-light-custom tbody tr:hover {
+                background-color: #f1f1f1;
+
+    }
+
+        .fw-bold {
+                color: var(--skyk-bg-dark) !important;
+
+    }
+
+
+        .partner-logo-thumb {
+                height: 45px;
+                border: none;
+                background-color: white;
+                border-radius: 4px;
+                object-fit: contain;
+
+    }
+
+        .bg-secondary-custom {
+                background-color: var(--skyk-bg-dark) !important;
+                color: white;
+                padding: 5px 10px;
+                border-radius: 4px;
+                font-weight: 700;
+
+    }
+
+
+
+\        .btn-primary-custom {
+                background-color: var(--skyk-primary-blue);
+                border-color: var(--skyk-primary-blue);
+                color: white;
+                font-weight: 600;
+                padding: 8px 15px;
+                border-radius: 4px;
+        transition: all 0.2s;
+
+    }
+
+    .btn-primary-custom:hover {
+        background-color: #117a8b;
+        border-color: #10707e;
+    }
+
+
+        .btn-action {
+                font-size: 0.9rem;
+                padding: 5px 10px;
+                min-width: 75px;
+                font-weight: 500;
+                border-radius: 4px;
+                transition: all 0.2s;
+
+                background-color: transparent !important;
+        box-shadow: none !important; 
+
+    }
+
+
+        .btn-edit {
+                border: 1px solid #28a745;
+                color: #28a745;
+
+    }
+
+        .btn-edit:hover {
+                background-color: #28a745 !important;
+                color: white !important;
+
+    }
+
+
+        .btn-detail {
+                border: 1px solid var(--skyk-primary-blue);
+                color: var(--skyk-primary-blue);
+
+    }
+
+        .btn-detail:hover {
+                background-color: var(--skyk-primary-blue) !important;
+                color: white !important;
+
+    }
+
+
+        .btn-delete {
+                border: 1px solid #dc3545;
+                color: #dc3545;
+
+    }
+
+        .btn-delete:hover {
+                background-color: #dc3545 !important;
+                color: white !important;
+
+    }
+</style>

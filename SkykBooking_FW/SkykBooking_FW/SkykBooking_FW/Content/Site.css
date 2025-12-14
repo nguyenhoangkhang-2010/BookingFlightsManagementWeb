@@ -1,0 +1,1183 @@
+﻿/* ------------------------------------------------------
+   1. VARIABLES & BASE STYLES (Biến màu & Cấu hình chung)
+   --------------------------------------------------- */
+:root {
+    --sk-bg-dark: #082837; /* Nền chính */
+    --sk-text-light: #AFC6D8; /* Chữ phụ */
+    --sk-accent: #456977; /* Màu nhấn (Nút, Viền) */
+    --sk-border: #D9D9D9; /* Viền ô nhập liệu */
+    --sk-black: #000000; /* Màu đen */
+    --sk-white: #FFFFFF; /* Màu trắng */
+}
+
+body {
+    background-color: var(--sk-bg-dark);
+    color: var(--sk-white);
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding-top: 0 !important; /* Quan trọng: Để Header đè lên ảnh nền */
+}
+
+/* --------------------------------
+   2. HEADER (Trong suốt & 2 tầng)
+   ----------------------------- */
+.skyk-header-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    color: white;
+    padding-top: 40px;
+}
+
+/* --- Tầng 1: Logo & Nút bấm --- */
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    position: relative;
+}
+
+/* Logo SKYK */
+.brand-center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+    .brand-center h1 {
+        font-family: 'Segoe UI', sans-serif;
+        font-size: 2.5rem;
+        font-weight: 350; /* Nét mảnh */
+        letter-spacing: 10px;
+        margin: 0;
+        color: white;
+        text-transform: uppercase;
+    }
+
+    .brand-center span {
+        font-size: 0.8rem;
+        font-weight: 300;
+        letter-spacing: 1px;
+        opacity: 0.9;
+        display: block;
+        margin-top: 5px;
+    }
+
+/* Khu vực nút Auth (Login/Register) */
+.auth-buttons {
+    margin-left: auto;
+    display: flex;
+    gap: 15px;
+}
+
+.btn-login-transparent {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid #082837;
+    color: #082837;
+    padding: 8px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+    .btn-login-transparent:hover {
+        background: white;
+    }
+
+.btn-register-dark {
+    background: #082837;
+    border: 1px solid #082837;
+    color: white;
+    padding: 8px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+    .btn-register-dark:hover {
+        background: #0b3d52;
+    }
+
+/* Đường kẻ ngang ngăn cách tầng 1 và 2 */
+.header-divider {
+    border-top: 1px solid rgba(255,255,255, 0.3);
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+/* --- Tầng 2: Menu phụ (Ngôn ngữ, Hỗ trợ...) --- */
+.header-bottom {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0 5%;
+    font-size: 0.95rem;
+}
+
+.nav-link-sub {
+    color: white !important;
+    margin-left: 30px;
+    text-decoration: none;
+    opacity: 0.9;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+}
+
+    .nav-link-sub:hover {
+        opacity: 1;
+        text-decoration: underline;
+    }
+
+/* Mũi tên nhỏ bên cạnh menu */
+.arrow-down::after {
+    content: "";
+    display: inline-block;
+    margin-left: 5px;
+    vertical-align: middle;
+    border-top: 4px solid white;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+}
+
+
+/* -------------------
+   3. HERO SEARCH BAR
+   ---------------- */
+.search-label {
+    font-size: 1.2rem;
+    font-weight: 400;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    display: block;
+}
+
+.search-pill {
+    background: linear-gradient(180deg, #fdfdfd 0%, #dcdcdc 100%);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    height: 70px;
+    padding: 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+
+.input-group-custom {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    height: 100%;
+    transition: background 0.3s;
+}
+
+    .input-group-custom:hover {
+        background: rgba(255,255,255,0.4);
+    }
+
+    .input-group-custom i {
+        color: #666;
+        font-size: 1.2rem;
+        margin-right: 15px;
+    }
+
+    .input-group-custom input {
+        border: none;
+        background: transparent;
+        width: 100%;
+        font-size: 1rem;
+        font-weight: 500;
+        color: #333;
+        outline: none;
+    }
+
+.pill-separator {
+    color: #777;
+    font-size: 1.2rem;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    border-right: 1px solid rgba(0,0,0,0.1);
+}
+
+
+/* ----------------
+   4. Khuyến mãi
+   ------------- */
+.card {
+    border-radius: 16px !important;
+}
+
+.card-title {
+    color: #082837;
+    font-size: 1.15rem;
+}
+
+/* Khung xám chứa mã */
+.gray-code-box {
+    background-color: #D9D9D9;
+    border-radius: 50px;
+    padding: 10px 15px;
+    font-weight: 600;
+    color: #333;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+}
+
+    .gray-code-box i {
+        color: #555;
+        font-size: 1rem;
+    }
+
+/* Nút Sao chép */
+.btn-copy {
+    background-color: white;
+    border: 1px solid #333;
+    color: #333;
+    border-radius: 50px;
+    padding: 8px 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+    height: 100%;
+}
+
+    .btn-copy:hover {
+        background-color: #000000;
+        color: white;
+    }
+
+
+/* ---------------------
+   5. Hiệu ứng Zoom ảnh
+   ------------------ */
+.zoom-frame {
+    width: 100%;
+    border-radius: 8px;
+    transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+}
+
+    .zoom-frame:hover {
+        transform: scale(1.05); /* Phóng to */
+        z-index: 10; /* Nổi lên trên */
+        box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+    }
+
+    .zoom-frame img {
+        width: 100%;
+        display: block;
+        border-radius: 8px;
+    }
+
+
+/* -----------
+   6. Dịch vụ
+   -------- */
+.service-box {
+    border-left: 1px solid rgba(255, 255, 255, 0.3); /* Kẻ dọc */
+    padding-left: 40px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 40px;
+}
+
+.service-number {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 300;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.service-title {
+    font-size: 3rem;
+    color: white;
+    font-weight: 300;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.service-desc {
+    color: var(--sk-text-light);
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    font-weight: 300;
+    /* Giới hạn chiều rộng để chữ tự xuống dòng đẹp */
+    max-width: 85%;
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+.btn-service-pill {
+    color: white;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    padding: 10px 30px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+}
+
+    .btn-service-pill:hover {
+        background-color: white;
+        color: var(--sk-bg-dark);
+        border-color: white;
+    }
+
+
+/* ----------
+   7. Footer
+   ------- */
+footer {
+    background-color: #001924;
+    padding: 80px 0;
+    color: white;
+    border-top: none;
+}
+
+.footer-logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    font-weight: 400;
+    letter-spacing: 15px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    line-height: 1;
+    text-align: center;
+}
+
+.footer-slogan {
+    font-size: 1rem;
+    font-weight: 300;
+    opacity: 0.9;
+    letter-spacing: 1px;
+}
+
+/* Kẻ dọc ngăn cách cột */
+.border-custom {
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+    margin-right: auto;
+}
+
+.footer-menu {
+    margin: 30px;
+    padding: 10px;
+    text-align: left;
+}
+
+    .footer-menu li {
+        margin-bottom: 50px;
+    }
+
+        .footer-menu li:last-child {
+            margin-bottom: 10px;
+        }
+
+    .footer-menu a {
+        color: white;
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: 400;
+        transition: opacity 0.3s;
+    }
+
+        .footer-menu a:hover {
+            opacity: 0.7;
+        }
+
+    .footer-menu i {
+        font-size: 1.1rem;
+    }
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+    .border-custom {
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 30px;
+        margin-top: 30px;
+    }
+
+    .footer-col {
+        margin-bottom: 20px;
+    }
+}
+
+
+/* ------------------
+   8. Tiện ích chung
+   --------------- */
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+.btn-primary-skyk {
+    background-color: var(--sk-accent);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-weight: bold;
+}
+/* ------------------
+   LOGIN PAGE STYLES
+   --------------- */
+
+.login-top-section {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.login-brand {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 2rem;
+    font-weight: 400;
+    letter-spacing: 10px;
+    color: black;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.login-slogan {
+    font-size: 0.8rem;
+    color: #333;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+.login-divider {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(0,0,0,0.1);
+    margin: 15px 0;
+}
+
+.login-menu a {
+    color: #333;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 0.95rem;
+    font-weight: 400;
+}
+
+    .login-menu a:hover {
+        color: black;
+        text-decoration: underline;
+    }
+
+.login-menu i {
+    font-size: 0.8rem;
+    margin-left: 5px;
+}
+
+
+.login-bottom-section {
+    background-color: var(--sk-bg-dark);
+    min-height: 40vh;
+    padding-bottom: 50px;
+    display: flex;
+}
+
+.custom-input-dark {
+    background-color: #d9d9d9 !important;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 15px;
+    color: #333;
+}
+
+    .custom-input-dark:focus {
+        background-color: #fff !important;
+        outline: none;
+        box-shadow: 0 0 5px rgba(255,255,255,0.5);
+    }
+
+.btn-black:hover {
+    background-color: #333 !important;
+    border-color: #555 !important;
+}
+
+/* --- TRANG BOOKING (Search Results) --- */
+
+.booking-page-body {
+    background-color: #0B2B38; 
+    min-height: 100vh;
+    padding-top: 7rem !important;
+}
+
+/* 2. Thanh tóm tắt chuyến bay (Thanh trắng to trên cùng) */
+.search-summary-bar {
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px 30px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.route-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+.route-info {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.btn-change-search {
+    background-color: #0B2B38;
+    color: white;
+    padding: 8px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.btn-change-search:hover {
+    background-color: #164659;
+    color: white;
+}
+
+/* 3. Sidebar bộ lọc (Bên trái) */
+.filter-sidebar {
+    color: white;
+    padding-right: 20px;
+}
+
+.filter-group {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.filter-title {
+    font-weight: 600;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+}
+
+.custom-check-item {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    color: #ccc;
+    cursor: pointer;
+}
+.custom-check-item input {
+    margin-right: 10px;
+}
+
+.price-slider-track {
+    height: 4px;
+    background: #4A6F7C;
+    position: relative;
+    margin: 20px 0;
+    border-radius: 2px;
+}
+.price-slider-fill {
+    position: absolute;
+    left: 0;
+    width: 60%;
+    height: 100%;
+    background: #6DD5FA; 
+}
+.price-thumb {
+    width: 16px;
+    height: 16px;
+    background: #6DD5FA;
+    border-radius: 50%;
+    position: absolute;
+    top: -6px;
+    left: 60%;
+    cursor: pointer;
+}
+
+.filter-tag {
+    background-color: white;
+    color: #333;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-right: 10px;
+    display: inline-block;
+    cursor: pointer;
+}
+.filter-tag.active {
+    background-color: #d9d9d9;
+}
+.filter-tag.red {
+    color: #e74c3c;
+}
+
+.flight-card-v2 {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.airline-logo-area {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.airline-logo-area img {
+    height: 25px;
+    width: auto;
+}
+.airline-name {
+    font-weight: 600;
+    color: #333;
+}
+
+.flight-time-area {
+    width: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.time-point h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 0;
+    color: #000;
+}
+.time-point span {
+    font-size: 0.8rem;
+    color: #777;
+}
+
+.duration-line {
+    flex-grow: 1;
+    text-align: center;
+    position: relative;
+}
+.duration-text {
+    font-size: 0.75rem;
+    color: #999;
+    background: white;
+    padding: 0 5px;
+    position: relative;
+    z-index: 1;
+}
+.line-arrow {
+    height: 1px;
+    background: #ccc;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 0;
+}
+.line-arrow::after {
+    content: '>';
+    position: absolute;
+    right: 0;
+    top: -8px;
+    color: #ccc;
+    font-size: 12px;
+}
+
+.price-action-area {
+    width: 25%;
+    text-align: right;
+}
+
+.price-v2 {
+    color: #E74C3C; 
+    font-weight: 700;
+    font-size: 1.1rem;
+    display: block;
+    margin-bottom: 5px;
+}
+.price-label {
+    font-size: 0.7rem;
+    color: #999;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.btn-select-flight {
+    background-color: #0B2B38;
+    color: white;
+    border: none;
+    padding: 5px 25px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    transition: 0.2s;
+}
+.btn-select-flight:hover {
+    background-color: #164659;
+}
+
+input[type=range] {
+    -webkit-appearance: none; 
+    width: 100%; 
+    background: transparent; 
+}
+
+input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background: #6DD5FA;
+    cursor: pointer;
+    margin-top: -6px; 
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+input[type=range]::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 4px;
+    cursor: pointer;
+    background: #4A6F7C;
+    border-radius: 2px;
+}
+
+.filter-title {
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.filter-title i {
+    transition: transform 0.3s ease;
+}
+
+.filter-group.collapsed .filter-title i {
+    transform: rotate(180deg);
+}
+
+.filter-content {
+    transition: all 0.3s ease;
+    overflow: hidden;
+    display: block; 
+}
+
+.filter-tag.red {
+    cursor: pointer;
+    transition: 0.2s;
+}
+.filter-tag.red:hover {
+    background-color: #ffcccc;
+}
+
+.search-hero-section {
+    position: relative;
+    background: linear-gradient(rgba(8, 40, 55, 0.7), rgba(8, 40, 55, 0.7)), url('Images/hero.jpg');
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 140px;
+    padding-bottom: 80px;
+    margin-bottom: 40px;
+}
+
+.search-summary-card {
+    background-color: white;
+    border-radius: 12px; 
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3); 
+    max-width: 900px; 
+    margin: 0 auto;
+}
+
+.summary-icon {
+    font-size: 1.8rem;
+    color: #082837;
+    margin-right: 25px;
+}
+
+.summary-info h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #082837;
+    margin: 0 0 5px 0;
+}
+
+.summary-info p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #666;
+    font-weight: 500;
+}
+
+.btn-change-search-v2 {
+    background-color: #082837;
+    color: white;
+    padding: 10px 35px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s;
+    font-size: 1rem;
+}
+
+.btn-change-search-v2:hover {
+    background-color: #164659;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.booking-page-body {
+    background-color: #082837; 
+    min-height: 100vh;
+}
+
+/* --- NEW NAVBAR STYLE --- */
+.skyk-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    width: 100%;
+    height: 70px; 
+    background-color: #082837;
+    border-bottom: 1px solid rgba(255,255,255,0.1); 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); 
+    border-radius: 0; 
+    display: flex;
+    align-items: center;
+}
+
+.skyk-navbar-container {
+    width: 100%;
+    max-width: 1400px; 
+    margin: 0 auto;
+    padding: 0 40px; 
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+
+.navbar-brand-custom {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem; 
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: white !important;
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.navbar-menu {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-item-link {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    font-size: 0.9rem; 
+    font-weight: 500;
+    transition: all 0.3s;
+    position: relative;
+}
+
+.nav-item-link:hover {
+    color: white;
+}
+
+.nav-item-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: white;
+    transition: width 0.3s;
+}
+.nav-item-link:hover::after {
+    width: 100%;
+}
+
+.navbar-auth {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-welcome-text {
+    color: rgba(255,255,255,0.9);
+    font-size: 0.85rem;
+    margin-right: 10px;
+}
+
+
+.btn-nav-outline {
+    border: 1px solid rgba(255,255,255,0.6);
+    color: white;
+    padding: 6px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: 0.3s;
+    background: transparent;
+    white-space: nowrap;
+}
+
+.btn-nav-outline:hover {
+    background: white;
+    color: #082837;
+    border-color: white;
+}
+
+.btn-nav-filled {
+    background-color: #03151d;
+    color: white;
+    padding: 6px 18px; 
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.btn-nav-filled:hover {
+    background-color: black;
+}
+
+@media (max-width: 992px) {
+    .navbar-menu { display: none; }
+}
+
+.hero-section {
+    padding-top: 100px;
+}
+
+.search-hero-section {
+    padding-top: 130px;
+}
+
+.search-edit-box {
+    background: white;
+    border-radius: 12px;
+    padding: 25px 35px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    max-width: 950px;
+    margin: 0 auto;
+    position: relative;
+    display: none; 
+}
+
+.btn-close-search {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 1.2rem;
+    color: #666;
+    cursor: pointer;
+    background: none;
+    border: none;
+    transition: 0.3s;
+}
+.btn-close-search:hover { color: #000; transform: scale(1.1); }
+
+.search-options-nav {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.search-pill-select {
+    background: #E0E0E0;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    color: #333;
+    font-size: 0.9rem;
+    cursor: pointer;
+    outline: none;
+    appearance: none; 
+    text-align: center;
+}
+.search-pill-select:hover { background: #d0d0d0; }
+
+.input-group-merged {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    background: white;
+    height: 60px; 
+    position: relative;
+    transition: 0.3s;
+}
+.input-group-merged:hover { border-color: #082837; }
+
+.input-half {
+    flex: 1;
+    border: none;
+    padding: 0 15px 0 45px; 
+    height: 100%;
+    outline: none;
+    font-weight: 600;
+    color: #333;
+    width: 100%;
+    background: transparent;
+}
+
+.input-label-float {
+    position: absolute;
+    top: 5px;
+    left: 45px;
+    font-size: 0.7rem;
+    color: #888;
+    pointer-events: none;
+}
+
+.input-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.input-separator-arrow {
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #999;
+    font-size: 1.2rem;
+}
+
+.btn-search-submit {
+    background-color: #456977; 
+    color: white;
+    padding: 10px 40px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.3s;
+    float: right;
+    margin-top: 20px;
+}
+.btn-search-submit:hover { background-color: #082837; }
+
+.btn-primary-custom {
+                background-color: var(--skyk-primary-blue);
+                border-color: var(--skyk-primary-blue);
+                color: white;
+                font-weight: 600;
+                padding: 8px 15px;
+                border-radius: 4px;
+        transition: all 0.2s;
+
+    }
+
+    .btn-primary-custom:hover {
+        background-color: #117a8b;
+        border-color: #10707e;
+    }
+
+
+        .btn-action {
+                font-size: 0.9rem;
+                padding: 5px 10px;
+                min-width: 75px;
+                font-weight: 500;
+                border-radius: 4px;
+                transition: all 0.2s;
+
+                background-color: transparent !important;
+        box-shadow: none !important; 
+
+    }
+
+
+        .btn-edit {
+                border: 1px solid #28a745;
+                color: #28a745;
+
+    }
+
+        .btn-edit:hover {
+                background-color: #28a745 !important;
+                color: white !important;
+
+    }
+
+
+        .btn-detail {
+                border: 1px solid var(--skyk-primary-blue);
+                color: var(--skyk-primary-blue);
+
+    }
+
+        .btn-detail:hover {
+                background-color: var(--skyk-primary-blue) !important;
+                color: white !important;
+
+    }
+
+
+        .btn-delete {
+                border: 1px solid #dc3545;
+                color: #dc3545;
+
+    }
+
+        .btn-delete:hover {
+                background-color: #dc3545 !important;
+                color: white !important;
+
+    }

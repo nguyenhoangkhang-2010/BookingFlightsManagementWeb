@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        :root {
+            --sk-bg-dark: #082837;
+            --sk-accent: #456977;
+            --sk-sidebar-width: 250px;
+        }
+
+        body {
+            background-color: #f4f7f9; 
+            color: #333;
+            font-family: 'Montserrat', sans-serif;
+            padding-top: 0 !important;
+        }
+
+        .admin-wrapper {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        .admin-sidebar {
+            width: var(--sk-sidebar-width);
+            background-color: var(--sk-bg-dark);
+            color: white;
+            box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            bottom: 0;
+            padding: 20px 0;
+        }
+
+        .sidebar-header {
+            text-align: center;
+            padding: 10px 0 30px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            margin-bottom: 15px;
+        }
+
+        .sidebar-menu ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .main-content {
+            padding: 30px; 
+        }
+
+        .sidebar-menu li a {
+            display: flex;
+            align-items: center;
+            padding: 12px 20px;
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: background-color 0.3s;
+            font-size: 0.95rem;
+        }
+
+            .sidebar-menu li a:hover,
+            .sidebar-menu li a.active {
+                background-color: #0c3546;
+                color: white;
+                border-left: 4px solid var(--sk-accent);
+                padding-left: 16px;
+            }
+
+        .sidebar-menu i {
+            margin-right: 10px;
+            width: 20px;
+            text-align: center;
+        }
+
+        .admin-content-wrapper {
+            margin-left: var(--sk-sidebar-width);
+            flex-grow: 1;
+            padding: 0;
+        }
+
+        .admin-navbar {
+            background: white;
+            padding: 15px 30px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+            .admin-navbar h2 {
+                margin: 0;
+                font-size: 1.5rem;
+                font-weight: 600;
+                color: var(--sk-bg-dark);
+            }
+
+        .admin-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="admin-wrapper">
+
+        <div class="admin-sidebar">
+            <div class="sidebar-header">
+                <h3 style="color:white; margin:0; letter-spacing: 2px;">SKYK ADMIN</h3>
+            </div>
+            <div class="sidebar-menu">
+                <ul>
+                    <li>
+                        <a href="@Url.Action("Index", "Home", new { area = "" })"
+                           class="@(ViewContext.RouteData.Values["Controller"].ToString() == "Home" && ViewContext.RouteData.Values["Action"].ToString() == "Index" ? "active" : "")">
+                            <i class="fa-solid fa-gauge-high"></i> Trang Chủ
+                        </a>
+                    </li>
+                    <li style="padding: 10px 20px; font-size: 0.8rem; color: #aaa;">QUẢN LÝ DỮ LIỆU</li>
+                    <li><a href="@Url.Action("Index", "ChuyenBay")"><i class="fa-solid fa-plane-departure"></i> Chuyến Bay</a></li>
+                    <li><a href="@Url.Action("Index", "DoiTac")" class="@(ViewContext.RouteData.Values["Controller"].ToString() == "DoiTac" ? "active" : "")"><i class="fa-solid fa-building"></i> Đối Tác/Hãng</a></li>
+                    <li><a href="@Url.Action("Index", "SanBay")"><i class="fa-solid fa-location-dot"></i> Sân Bay</a></li>
+                    <li style="padding: 10px 20px; font-size: 0.8rem; color: #aaa;">QUẢN LÝ KHÁC</li>
+                    <li><a href="@Url.Action("Index", "DatVe")"><i class="fa-solid fa-ticket"></i> Đặt Vé</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="admin-content-wrapper">
+            <div class="main-content">
+                @RenderBody()
+            </div>
+        </div>
+
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+</body>
+</html>

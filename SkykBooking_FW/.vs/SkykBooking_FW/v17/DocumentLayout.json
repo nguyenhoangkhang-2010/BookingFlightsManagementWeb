@@ -1,0 +1,782 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|d:\\daihoc\\hocky1_nam2025\\cnpm\\doan\\skykbooking_fw\\skykbooking_fw\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\controllers\\doitaccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\controllers\\doitaccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\controllers\\sanbaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\controllers\\sanbaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\controllers\\chuyenbaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\controllers\\chuyenbaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\chuyenbay\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\chuyenbay\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\chuyenbay\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\chuyenbay\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\chuyenbay\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\chuyenbay\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\chuyenbay\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\chuyenbay\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\chuyenbay\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\chuyenbay\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\sanbay\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\sanbay\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\sanbay\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\sanbay\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\sanbay\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\sanbay\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\sanbay\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\sanbay\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\sanbay\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\sanbay\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\views\\user\\mybookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\views\\user\\mybookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\views\\user\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\views\\user\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\models\\bookingdisplayvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\models\\bookingdisplayvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\views\\booking\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\views\\booking\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\views\\booking\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\views\\booking\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\controllers\\managecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\controllers\\managecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\models\\skykentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\models\\skykentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\doitac\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\doitac\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\doitac\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\doitac\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\doitac\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\doitac\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\doitac\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\doitac\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\views\\doitac\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\views\\doitac\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\models\\fareviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\models\\fareviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\views\\booking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\views\\booking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\migrations\\202512131738390_khoitaodatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\migrations\\202512131738390_khoitaodatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\skykbooking_fw\\models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C6F6F51-8670-4628-A313-2B9948C92E5B}|SkykBooking_FW\\SkykBooking_FW.csproj|solutionrelative:skykbooking_fw\\models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 607,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DoiTacController.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Controllers\\DoiTacController.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Controllers\\DoiTacController.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Controllers\\DoiTacController.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Controllers\\DoiTacController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:16:23.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChuyenBayController.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Controllers\\ChuyenBayController.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Controllers\\ChuyenBayController.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Controllers\\ChuyenBayController.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Controllers\\ChuyenBayController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAwwHQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:12:08.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SanBayController.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Controllers\\SanBayController.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Controllers\\SanBayController.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Controllers\\SanBayController.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Controllers\\SanBayController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAUwE4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:34:17.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAwCwAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T17:47:50.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAALUAAAAAAAAAAAAAwMsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T17:48:04.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Create.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Create.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Create.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:24:36.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Delete.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Delete.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:21:31.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Details.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Details.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Details.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:23:03.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Edit.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Edit.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:25:34.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Index.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Index.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Index.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\ChuyenBay\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:13:46.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Create.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Create.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Create.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Create.cshtml",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:02:12.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Delete.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Delete.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:03:32.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Details.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Details.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Details.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:03:19.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Edit.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Edit.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:03:01.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Index.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Index.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Index.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\SanBay\\Index.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T13:42:26.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T09:28:01.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T09:21:21.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Web.config",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Web.config",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Web.config",
+              "RelativeToolTip": "SkykBooking_FW\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-13T17:37:14.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "web.config",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\web.config",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\web.config",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\web.config",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-14T16:14:36.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Controllers\\UserController.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:07:24.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MyBookings.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\User\\MyBookings.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Views\\User\\MyBookings.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\User\\MyBookings.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Views\\User\\MyBookings.cshtml",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T16:08:38.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\User\\History.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Views\\User\\History.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\User\\History.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Views\\User\\History.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T16:08:47.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BookingDisplayVM.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Models\\BookingDisplayVM.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Models\\BookingDisplayVM.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Models\\BookingDisplayVM.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Models\\BookingDisplayVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:08:08.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAANsAAAAAAAAAAAAAAPEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T15:30:42.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAFgBAAAAAAAAAAAAAFoBAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T15:17:36.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAANMAAAAAAAAAAAAwwN8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T10:29:35.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:43:09.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Controllers\\BookingController.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:54:11.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Booking\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Views\\Booking\\Checkout.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Booking\\Checkout.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Views\\Booking\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T20:13:24.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Booking\\Search.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Views\\Booking\\Search.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Booking\\Search.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Views\\Booking\\Search.cshtml",
+              "ViewState": "AgIAAPcBAAAAAAAAAAAQwO0BAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T17:58:24.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ManageController.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Controllers\\ManageController.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Controllers\\ManageController.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Controllers\\ManageController.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Controllers\\ManageController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:43:07.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SkykEntities.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Models\\SkykEntities.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Models\\SkykEntities.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Models\\SkykEntities.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Models\\SkykEntities.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:08:33.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Index.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Index.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Index.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T09:29:56.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Details.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Details.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Details.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T13:24:21.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T11:40:11.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Delete.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Delete.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Delete.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAwwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T13:29:44.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Edit.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Edit.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Edit.cshtml",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAQwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T13:12:37.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Create.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Create.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Create.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\Views\\DoiTac\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T12:49:07.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Startup.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Startup.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Startup.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Startup.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAqwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T09:14:59.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AccountViewModels.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Models\\AccountViewModels.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Models\\AccountViewModels.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Models\\AccountViewModels.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Models\\AccountViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T11:39:16.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AdminAreaRegistration.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T09:18:50.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FareViewModel.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Models\\FareViewModel.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Models\\FareViewModel.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Models\\FareViewModel.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Models\\FareViewModel.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwBAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T20:18:41.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Booking\\Index.cshtml",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Views\\Booking\\Index.cshtml",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Views\\Booking\\Index.cshtml",
+              "RelativeToolTip": "SkykBooking_FW\\Views\\Booking\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T19:12:00.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "202512131738390_KhoiTaoDatabase.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Migrations\\202512131738390_KhoiTaoDatabase.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Migrations\\202512131738390_KhoiTaoDatabase.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Migrations\\202512131738390_KhoiTaoDatabase.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Migrations\\202512131738390_KhoiTaoDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:38:55.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Migrations\\Configuration.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAwEoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:38:00.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IdentityModels.cs",
+              "DocumentMoniker": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Models\\IdentityModels.cs",
+              "RelativeDocumentMoniker": "SkykBooking_FW\\Models\\IdentityModels.cs",
+              "ToolTip": "D:\\DaiHoc\\HocKy1_Nam2025\\CNPM\\DoAn\\SkykBooking_FW\\SkykBooking_FW\\Models\\IdentityModels.cs",
+              "RelativeToolTip": "SkykBooking_FW\\Models\\IdentityModels.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:35:46.771Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 29,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 29,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

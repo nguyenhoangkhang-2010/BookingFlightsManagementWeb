@@ -1,0 +1,272 @@
+﻿@model IEnumerable<SkykBooking_FW.Models.BookingDisplayVM>
+@{
+    ViewBag.Title = "Lịch sử giao dịch";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    string current = ViewBag.CurrentFilter as string;
+}
+
+<style>
+    :root {
+        --sk-bg-dark: #082837;
+        --sk-text-light: #AFC6D8;
+        --sk-white: #FFFFFF;
+        --sk-accent: #456977;
+        --sk-black: #000000;
+        --sk-border: #D9D9D9;
+    }
+
+    .dashboard-container {
+        background-color: var(--sk-bg-dark);
+        min-height: 100vh;
+        padding-top: 100px;
+        padding-bottom: 80px;
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    .user-sidebar {
+        background-color: white;
+        border-radius: 16px;
+        padding: 30px 0;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        color: #333;
+    }
+
+    .sidebar-user-info {
+        text-align: center;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #eee;
+        margin-bottom: 10px;
+    }
+
+    .sidebar-menu-item {
+        display: flex;
+        align-items: center;
+        padding: 15px 30px;
+        color: #555;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.2s;
+        border-left: 4px solid transparent;
+        font-size: 0.95rem;
+    }
+
+        .sidebar-menu-item:hover {
+            background-color: #f4f4f4;
+            color: #000;
+            text-decoration: none;
+        }
+
+        .sidebar-menu-item.active {
+            background-color: #eef2f5;
+            color: #000;
+            font-weight: 700;
+            border-left: 4px solid var(--sk-accent);
+        }
+
+        .sidebar-menu-item i {
+            width: 30px;
+            text-align: center;
+            margin-right: 10px;
+        }
+
+    .filter-btn {
+        background: transparent;
+        color: var(--sk-text-light);
+        border: 1px solid var(--sk-text-light);
+        padding: 8px 20px;
+        border-radius: 50px;
+        margin-right: 10px;
+        font-size: 0.9rem;
+        transition: 0.3s;
+        text-decoration: none;
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+
+        .filter-btn:hover {
+            border-color: white;
+            color: white;
+            text-decoration: none;
+        }
+
+        .filter-btn.active {
+            background-color: white;
+            color: var(--sk-bg-dark);
+            border-color: white;
+            font-weight: 700;
+        }
+
+    .filter-btn-custom {
+        background-color: var(--sk-accent);
+        color: white;
+        border: none;
+    }
+
+        .filter-btn-custom:hover {
+            background-color: #5a8291;
+            color: white;
+        }
+
+    .ticket-card {
+        background-color: white;
+        border-radius: 16px;
+        padding: 25px;
+        margin-bottom: 20px;
+        color: #333;
+        position: relative;
+        border-left: 6px solid #28a745;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+
+        .ticket-card:hover {
+            transform: translateY(-5px);
+        }
+
+    .ticket-route {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--sk-bg-dark);
+        margin-bottom: 5px;
+    }
+
+    .empty-state-box {
+        background: rgba(255,255,255, 0.05);
+        border: 2px dashed var(--sk-text-light);
+        border-radius: 16px;
+        padding: 60px;
+        text-align: center;
+        color: white;
+    }
+
+    .custom-input-dark {
+        background-color: #f0f0f0;
+        border: none;
+        border-radius: 5px;
+        padding: 10px;
+        width: 100%;
+    }
+
+    .btn-primary-skyk {
+        background-color: var(--sk-accent);
+        color: white;
+        border: none;
+        padding: 10px;
+        width: 100%;
+        border-radius: 5px;
+        font-weight: bold;
+    }
+</style>
+
+<div class="dashboard-container">
+    <div class="container">
+
+        <div class="mb-5">
+            <h2 class="text-white mb-2" style="font-size: 2.5rem; font-weight: 300; text-transform: uppercase;">
+                Tùy chỉnh chuyến bay,<br>khởi đầu hành trình mới
+            </h2>
+            <p style="color: var(--sk-text-light);">Bay để thấy - Sống để trải nghiệm</p>
+        </div>
+
+        <div class="row">
+            <div class="col-md-3">
+                <div class="user-sidebar">
+                    <div class="sidebar-user-info">
+                        <i class="fas fa-user-circle fa-4x mb-3" style="color: var(--sk-bg-dark);"></i>
+                        <h5 class="fw-bold mb-0">@User.Identity.Name</h5>
+                        <small class="text-muted">Thành viên SKYK</small>
+                    </div>
+
+                    <div class="mt-3">
+                        <a href="#" class="sidebar-menu-item">
+                            <i class="fas fa-user"></i> Tên tài khoản
+                        </a>
+                        <a href="@Url.Action("MyBookings", "User")" class="sidebar-menu-item">
+                            <i class="fas fa-file-invoice"></i> Đặt chỗ của tôi
+                        </a>
+                        <a href="@Url.Action("History", "User")" class="sidebar-menu-item active">
+                            <i class="fas fa-history"></i> Danh sách giao dịch
+                        </a>
+
+                        @using (Html.BeginForm("LogOff", "Account", FormMethod.Post, new { id = "logoutForm" }))
+                        {
+                            @Html.AntiForgeryToken()
+                            <a href="javascript:document.getElementById('logoutForm').submit()" class="sidebar-menu-item text-danger">
+                                <i class="fas fa-sign-out-alt"></i> Đăng xuất
+                            </a>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-9">
+                <div class="mb-4 d-flex align-items-center flex-wrap">
+                    <a href="@Url.Action("History", new { filterType = "90days" })" class="filter-btn @(current == "90days" ? "active" : "")">90 ngày qua</a>
+                    <a href="@Url.Action("History", new { filterType = "9months" })" class="filter-btn @(current == "9months" ? "active" : "")">9 tháng trước</a>
+                    <a href="@Url.Action("History", new { filterType = "1year" })" class="filter-btn @(current == "1year" ? "active" : "")">1 năm hơn</a>
+
+                    <button class="filter-btn filter-btn-custom ms-auto" onclick="toggleDate()">
+                        <i class="far fa-calendar-alt me-2"></i> Ngày tùy chọn
+                    </button>
+                </div>
+
+                <div id="dateForm" style="display:none;" class="bg-white p-4 rounded-3 mb-4 shadow-sm text-dark">
+                    @using (Html.BeginForm("History", "User", FormMethod.Get, new { @class = "row g-3 align-items-end" }))
+                    {
+                        <input type="hidden" name="filterType" value="custom" />
+                        <div class="col-md-8">
+                            <label class="fw-bold mb-1">Chọn ngày bắt đầu:</label>
+                            <input type="date" name="customDate" class="form-control custom-input-dark" required />
+                        </div>
+                        <div class="col-md-4">
+                            <button type="submit" class="btn-primary-skyk">Lọc kết quả</button>
+                        </div>
+                    }
+                </div>
+
+                @if (Model != null && Model.Any())
+                {
+                    foreach (var item in Model)
+                    {
+                        <div class="ticket-card">
+                            <div class="row align-items-center">
+                                <div class="col-md-2 text-center border-end">
+                                    <h2 class="m-0 fw-bold" style="color: var(--sk-accent);">@item.NgayDat.Day</h2>
+                                    <small class="text-uppercase text-muted">Tháng @item.NgayDat.Month</small>
+                                </div>
+                                <div class="col-md-7 ps-4">
+                                    <div class="ticket-route">
+                                        @item.TenSanBayDi <i class="fas fa-arrow-right mx-2 text-muted" style="font-size:0.8rem;"></i> @item.TenSanBayDen
+                                    </div>
+                                    <p class="mb-0 text-muted small">
+                                        <i class="fas fa-ticket-alt me-1"></i> Mã vé: <strong>#@item.MaDatVe</strong> &nbsp;|&nbsp;
+                                        <i class="fas fa-plane me-1"></i> @item.MaSoChuyenBay
+                                    </p>
+                                </div>
+                                <div class="col-md-3 text-end">
+                                    <h5 class="text-success fw-bold mb-1">@item.TongTien.ToString("N0") VNĐ</h5>
+                                    <a href="#" class="btn btn-sm btn-outline-dark rounded-pill px-3">Chi tiết</a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="empty-state-box">
+                        <i class="fas fa-search fa-4x mb-3" style="color: var(--sk-text-light);"></i>
+                        <h4>Không tìm thấy giao dịch</h4>
+                        <p class="mb-0" style="color: var(--sk-text-light);">Chưa có vé nào được thanh toán trong khoảng thời gian này.</p>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function toggleDate() {
+        var x = document.getElementById("dateForm");
+        x.style.display = (x.style.display === "none") ? "block" : "none";
+    }
+</script>

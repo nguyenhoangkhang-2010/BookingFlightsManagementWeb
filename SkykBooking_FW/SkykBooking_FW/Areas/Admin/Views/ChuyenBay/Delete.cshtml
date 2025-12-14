@@ -1,0 +1,75 @@
+﻿@model SkykBooking_FW.Models.ChuyenBay
+@{
+    ViewBag.Title = "Xác Nhận Xóa Chuyến Bay: " + Model.MaSoChuyenBay;
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="admin-form-wrapper">
+    <h3 class="admin-title text-danger">Xác Nhận Xóa Chuyến Bay</h3>
+    <p class="text-danger lead">Bạn có chắc chắn muốn xóa vĩnh viễn chuyến bay **@Model.MaSoChuyenBay** không?</p>
+
+    <div class="admin-table-card form-content-padding details-card">
+        <dl class="dl-horizontal">
+            <dt>Mã Chuyến:</dt>
+            <dd><p class="form-control-static fw-bold text-success">@Html.DisplayFor(model => model.MaChuyenBay)</p></dd>
+
+            <dt>Tuyến Bay:</dt>
+            <dd>
+                <p class="form-control-static fw-bold text-lg">
+                    @Html.DisplayFor(model => model.SanBayDi.MaSanBay) (@Html.DisplayFor(model => model.SanBayDi.ThanhPho))
+                    <i class="fa-solid fa-arrow-right mx-2 text-primary"></i> 
+                    @Html.DisplayFor(model => model.SanBayDen.MaSanBay) (@Html.DisplayFor(model => model.SanBayDen.ThanhPho))
+                </p>
+            </dd>
+
+            <dt>Hãng Bay:</dt>
+            <dd><p class="form-control-static">@Html.DisplayFor(model => model.DoiTac.TenDoiTac)</p></dd>
+
+            <dt>Thời Gian Di/Đến:</dt>
+            <dd>
+                <p class="form-control-static">
+                    Di: @Model.ThoiGianDi.ToString("dd/MM/yyyy HH:mm") <br />
+                    Đến: @Model.ThoiGianDen.ToString("dd/MM/yyyy HH:mm")
+                </p>
+            </dd>
+            
+            <dt>Giá Vé:</dt>
+            <dd><p class="form-control-static fw-bold text-primary-custom">@Model.GiaVe.ToString("N0") VNĐ</p></dd>
+            
+            <dt>Tổng Số Ghế:</dt>
+            <dd><p class="form-control-static">@Html.DisplayFor(model => model.TongSoGhe) ghế</p></dd>
+
+        </dl>
+
+        @using (Html.BeginForm("Delete", "ChuyenBay", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+            @Html.HiddenFor(model => model.MaChuyenBay)
+
+            <div class="pt-3 border-top-custom">
+                <input type="submit" value="Xóa Vĩnh Viễn" class="btn btn-danger me-3" />
+                <a href="@Url.Action("Index")" class="btn btn-secondary-outline-custom">Hủy</a>
+            </div>
+        }
+    </div>
+</div>
+
+<style>
+    :root { --skyk-primary-blue: #17a2b8; --skyk-bg-dark: #0b2b38; }
+    .admin-navbar h2 { display: none; }
+    .admin-form-wrapper { max-width: 600px; margin: 0 auto; padding-top: 20px; }
+    .admin-title { color: var(--skyk-bg-dark); font-weight: 700; font-size: 1.8rem; margin-bottom: 20px; }
+    .admin-table-card.form-content-padding { background-color: white; border-radius: 8px; box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05); padding: 30px !important; }
+    
+    .dl-horizontal { line-height: 1.8; }
+    .dl-horizontal dt { font-weight: 600; color: var(--skyk-bg-dark); margin-top: 10px; width: 150px; }
+    .dl-horizontal dd { margin-left: 170px; margin-bottom: 10px; }
+    .form-control-static { font-size: 1rem; padding-top: 5px; }
+    .text-lg { font-size: 1.1rem; }
+    .text-primary-custom { color: var(--skyk-primary-blue) !important; }
+    
+    .btn-danger { padding: 8px 15px; border-radius: 4px; font-weight: 600; }
+    .btn-secondary-outline-custom { background-color: transparent; border: 1px solid #6c757d; color: #6c757d; padding: 8px 15px; border-radius: 4px; text-decoration: none; transition: all 0.2s; }
+    .btn-secondary-outline-custom:hover { background-color: #6c757d; color: white; }
+    .border-top-custom { border-top: 1px solid #eee; margin-top: 15px; padding-top: 15px; }
+</style>

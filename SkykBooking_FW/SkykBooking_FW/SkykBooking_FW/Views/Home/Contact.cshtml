@@ -1,0 +1,362 @@
+﻿@{
+    ViewBag.Title = "Hỗ trợ khách hàng";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - SKYK</title>
+
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+body {
+    background-color: #0b2b38 !important;
+    color: white;
+    padding-top: 0 !important;
+    min-height: 100vh;
+}
+
+.custom-login-header, .login-menu {
+    display: none !important;
+}
+
+.body-content {
+    padding-top: 0 !important;
+}
+
+/* ===== HERO ===== */
+.login-top-section-layout {
+    position: relative;
+    margin-top: -70px;
+    height: 650px;
+    width: 100%;
+    background-image: url('@Url.Content("~/Content/Images/hero3.jpg")');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(11,43,56,0.45) 0%, #0b2b38 100%);
+}
+
+.hero-text-area-layout {
+    position: absolute;
+    bottom: 140px;
+    left: 80px;
+    max-width: 600px;
+    z-index: 10;
+}
+
+.login-title {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.login-subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* ===== FORM ===== */
+.login-bottom-section-layout {
+    background-color: #0b2b38;
+    margin-top: -120px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    padding-bottom: 60px;
+    position: relative;
+    z-index: 50;
+}
+
+.login-form-container {
+    max-width: 900px;
+    padding-top: 50px;
+}
+
+.login-label {
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.85);
+}
+
+.custom-input-dark {
+    background-color: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 6px;
+    padding: 12px 14px;
+    color: white;
+}
+
+.custom-input-dark:focus {
+    outline: none;
+    box-shadow: none;
+    border-color: #ffffff;
+}
+
+.btn-support-submit {
+    background-color: black;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 700;
+    padding: 12px 40px;
+    border-radius: 8px;
+}
+
+.support-fab {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 52px;
+    height: 52px;
+    background: #e6f4f8;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0b2b38;
+    font-size: 22px;
+}
+
+/* ===== MOBILE ===== */
+@@media (max-width: 768px) {
+    .login-top-section-layout {
+        height: 45vh;
+        margin-top: -50px;
+    }
+    .hero-text-area-layout {
+        left: 25px;
+        bottom: 80px;
+    }
+    .login-title {
+        font-size: 2rem;
+    }
+}
+
+/* ===== SERVICES ===== */
+.services-section {
+    background-color: #0b2b38;
+    padding: 100px 0 120px;
+}
+
+.services-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 60px;
+}
+
+.services-line {
+    width: 40px;
+    height: 2px;
+    background-color: rgba(255,255,255,0.6);
+}
+
+.services-title {
+    font-size: 1rem;
+    letter-spacing: 2px;
+    opacity: 0.8;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px 80px;
+}
+
+.service-item {
+    position: relative;
+    padding-left: 30px;
+}
+
+.service-item::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1px;
+    height: 100%;
+    background-color: rgba(255,255,255,0.25);
+}
+
+.service-number {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    margin-bottom: 10px;
+}
+
+.service-item h3 {
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.service-item p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    opacity: 0.85;
+    max-width: 420px;
+}
+
+.service-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 6px 16px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 20px;
+    font-size: 0.85rem;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.service-link:hover {
+    background-color: white;
+    color: #0b2b38;
+}
+
+/* ===== MOBILE ===== */
+@@media (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .service-item h3 {
+        font-size: 1.6rem;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <div class="login-page-container-with-layout">
+
+        <!-- HERO -->
+        <div class="login-top-section-layout">
+            <div class="image-overlay"></div>
+
+            <div class="hero-text-area-layout">
+                <h2 class="login-title">Hỗ trợ khách hàng</h2>
+                <p class="login-subtitle">Chúng tôi luôn sẵn sàng hỗ trợ bạn 24/7</p>
+            </div>
+        </div>
+
+        <!-- FORM -->
+        <div class="login-bottom-section-layout">
+            <div class="container login-form-container">
+
+                <form>
+
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <label class="login-label">Họ và tên:</label>
+                            <input type="text" class="form-control custom-input-dark">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="login-label">Email:</label>
+                            <input type="email" class="form-control custom-input-dark">
+                        </div>
+                    </div>
+
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <label class="login-label">Số điện thoại:</label>
+                            <input type="text" class="form-control custom-input-dark">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="login-label">Tiêu đề:</label>
+                            <input type="text" class="form-control custom-input-dark">
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="login-label">Nội dung cần hỗ trợ:</label>
+                        <textarea rows="6" class="form-control custom-input-dark"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-support-submit">
+                        Gửi hỗ trợ
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+
+    <section class="services-section">
+        <div class="container">
+
+            <div class="services-header">
+                <span class="services-line"></span>
+                <span class="services-title">Dịch vụ</span>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-item">
+                    <div class="service-number">01</div>
+                    <h3>Đặt vé</h3>
+                    <p>
+                        Dễ dàng tìm kiếm và đặt vé máy bay chỉ trong vài bước đơn giản.
+                        So sánh giá từ nhiều hãng hàng không, chọn chuyến bay phù hợp
+                        và thanh toán nhanh chóng – tất cả trong một nơi duy nhất.
+                    </p>
+                    <a href="/Booking/Index" class="service-link">Đọc thêm →</a>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-number">02</div>
+                    <h3>Lịch sử đặt vé</h3>
+                    <p>
+                        Theo dõi và quản lý toàn bộ vé đã đặt của bạn.
+                        Xem lại chi tiết chuyến bay, kiểm tra tình trạng vé,
+                        hoặc tải lại hóa đơn bất cứ lúc nào – tiện lợi và bảo mật.
+                    </p>
+                    <a href="#" class="service-link">Đọc thêm →</a>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-number">03</div>
+                    <h3>Hỗ trợ</h3>
+                    <p>
+                        Đội ngũ chăm sóc khách hàng luôn sẵn sàng 24/7
+                        để giải đáp mọi thắc mắc, hỗ trợ thay đổi thông tin vé,
+                        hoàn tiền hoặc hướng dẫn đặt vé nhanh chóng.
+                    </p>
+                    <a href="#" class="service-link">Đọc thêm →</a>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-number">04</div>
+                    <h3>Đối tác</h3>
+                    <p>
+                        Hợp tác cùng những hãng hàng không và đối tác du lịch hàng đầu.
+                        Chúng tôi cam kết mang đến giá vé cạnh tranh, dịch vụ chất lượng
+                        và trải nghiệm bay đáng tin cậy.
+                    </p>
+                    <a href="/Home/About" class="service-link">Đọc thêm →</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <div class="support-fab">
+        <i class="fa-solid fa-paper-plane"></i>
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+</body>
+</html>

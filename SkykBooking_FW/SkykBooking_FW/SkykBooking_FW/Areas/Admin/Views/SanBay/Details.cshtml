@@ -1,0 +1,51 @@
+﻿@model SkykBooking_FW.Models.SanBay
+@{
+    ViewBag.Title = "Chi Tiết Sân Bay: " + Model.MaSanBay;
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="admin-form-wrapper"> 
+    <h3 class="admin-title">Chi Tiết Sân Bay: @Model.MaSanBay</h3>
+
+    <div class="admin-table-card form-content-padding details-card">
+        <dl class="dl-horizontal">
+            <dt>Mã Sân Bay:</dt>
+            <dd><p class="form-control-static fw-bold text-success">@Html.DisplayFor(model => model.MaSanBay)</p></dd>
+
+            <dt>Tên Sân Bay:</dt>
+            <dd><p class="form-control-static fw-bold text-lg">@Html.DisplayFor(model => model.TenSanBay)</p></dd>
+
+            <dt>Thành Phố:</dt>
+            <dd><p class="form-control-static">@Html.DisplayFor(model => model.ThanhPho)</p></dd>
+
+            <dt>Quốc Gia:</dt>
+            <dd><p class="form-control-static">@Html.DisplayFor(model => model.QuocGia)</p></dd>
+        </dl>
+        
+        <div class="pt-3 border-top-custom">
+            <a href="@Url.Action("Edit", new { id = Model.MaSanBay })" 
+               class="btn btn-action btn-detail me-3"><i class="fa-solid fa-pen-to-square"></i> Sửa</a>
+            <a href="@Url.Action("Index")" class="btn btn-secondary-outline-custom">Quay lại danh sách</a>
+        </div>
+    </div>
+</div>
+
+<style>
+    :root { --skyk-primary-blue: #17a2b8; --skyk-bg-dark: #0b2b38; }
+    .admin-navbar h2 { display: none; }
+    .admin-form-wrapper { max-width: 600px; margin: 0 auto; padding-top: 20px; }
+    .admin-title { color: var(--skyk-bg-dark); font-weight: 700; font-size: 1.8rem; margin-bottom: 20px; }
+    .admin-table-card.form-content-padding { background-color: white; border-radius: 8px; box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05); padding: 30px !important; }
+    
+    .dl-horizontal { line-height: 1.8; }
+    .dl-horizontal dt { font-weight: 600; color: var(--skyk-bg-dark); margin-top: 10px; width: 150px; }
+    .dl-horizontal dd { margin-left: 170px; margin-bottom: 10px; }
+    .form-control-static { font-size: 1rem; padding-top: 5px; }
+    .text-lg { font-size: 1.1rem; }
+    
+    .btn-action.btn-detail { background-color: transparent; border: 1px solid var(--skyk-primary-blue); color: var(--skyk-primary-blue); padding: 8px 15px; border-radius: 4px; transition: all 0.2s; font-weight: 600; }
+    .btn-action.btn-detail:hover { background-color: var(--skyk-primary-blue); color: white; }
+    .btn-secondary-outline-custom { background-color: transparent; border: 1px solid #6c757d; color: #6c757d; padding: 8px 15px; border-radius: 4px; text-decoration: none; transition: all 0.2s; }
+    .btn-secondary-outline-custom:hover { background-color: #6c757d; color: white; }
+    .border-top-custom { border-top: 1px solid #eee; margin-top: 15px; padding-top: 15px; }
+</style>
